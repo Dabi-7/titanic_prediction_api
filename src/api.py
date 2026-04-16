@@ -7,7 +7,7 @@ import os
 app = FastAPI(title="Titanic Survival Prediction API")
 
 # Load the model at startup
-MODEL_PATH = "models/trained_rf_model.joblib"
+MODEL_PATH = "models/trained_RF_titanic_model.joblib"
 if os.path.exists(MODEL_PATH):
     model = joblib.load(MODEL_PATH)
 else:
@@ -20,6 +20,7 @@ class PassengerData(BaseModel):
     SibSp: int
     Parch: int
     Fare: float
+    Sex_male: int
     # Add any other features your specific model requires!
 
 @app.get("/")
