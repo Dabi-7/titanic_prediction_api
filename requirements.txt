@@ -1,0 +1,10 @@
+pandas
+scikit-learn
+joblib
+kagglehub
+pytest
+mlflow
+huggingface_hub
+fastapi
+uvicorn
+pydantic
